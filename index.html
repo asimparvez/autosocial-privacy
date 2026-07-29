@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Social — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.125rem; margin-top: 2.25rem; }
+  .updated { opacity: .65; font-size: .9rem; margin-top: 0; }
+  code { font-size: .9em; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+</style>
+</head>
+<body>
+
+<h1>Auto Social — Privacy Policy</h1>
+<p class="updated">Last updated: 30 July 2026</p>
+
+<p>Auto Social lets an Instagram professional account owner send automatic replies to
+direct messages they receive. This policy describes what the app stores, why, and how
+to have it removed.</p>
+
+<h2>What we collect</h2>
+<p>Only what the automation needs, and only after you explicitly connect your
+Instagram account:</p>
+<ul>
+  <li><strong>Instagram profile details</strong> — your account ID, username,
+      account type, profile picture URL, and follower and media counts.</li>
+  <li><strong>An Instagram access token</strong>, so the app can read incoming
+      messages and send replies on your behalf.</li>
+  <li><strong>Direct messages involving your account</strong> — message text,
+      attachment references, the sender's Instagram-scoped ID, and timestamps.
+      Inbound messages and the replies we send are both recorded.</li>
+  <li><strong>The automation rules you create</strong> — keywords and the reply
+      content you configure.</li>
+</ul>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>We do not sell, rent, or share your data with advertisers or data brokers.</li>
+  <li>We do not use your messages to train machine learning models.</li>
+  <li>We do not read or send messages for any account other than the ones you
+      have connected.</li>
+</ul>
+
+<h2>Why we store it</h2>
+<p>Messages are stored so that a rule can be matched against them, so a message is
+never replied to twice, and so you can see what the automation has sent. Tokens are
+stored because replies are sent in the background, when the app is not running.</p>
+
+<h2>Where it is stored</h2>
+<p>All data is held in a Supabase-hosted Postgres database. Access tokens and message
+history are restricted to the server: they are not readable by other users of the
+service. Messages travel to and from Instagram over HTTPS.</p>
+
+<h2>Third parties</h2>
+<ul>
+  <li><strong>Meta Platforms</strong> — Instagram's own API, which delivers your
+      messages to us and sends your replies.</li>
+  <li><strong>Supabase</strong> — database and server hosting.</li>
+</ul>
+<p>No one else receives your data.</p>
+
+<h2>How long we keep it</h2>
+<p>Until you remove it. If you disconnect Auto Social from your Instagram account,
+the access token stops working immediately and automation stops. Your stored history
+is kept until you ask for it to be deleted, so that reconnecting does not lose your
+configuration.</p>
+
+<h2>Deleting your data</h2>
+<p>Two ways, both of which erase your profile record, tokens, message history, and
+automation rules:</p>
+<ul>
+  <li>In Instagram, open <strong>Settings and privacy → Apps and websites</strong>,
+      then remove Auto Social. This notifies us automatically.</li>
+  <li>Email <a href="mailto:asimparvez91@gmail.com">asimparvez91@gmail.com</a> and
+      ask for deletion. Include your Instagram username.</li>
+</ul>
+<p>Requests made through Instagram are handled automatically and return a confirmation
+code you can use to check the status of the request.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:asimparvez91@gmail.com">asimparvez91@gmail.com</a></p>
+
+</body>
+</html>
